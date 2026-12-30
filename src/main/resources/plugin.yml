@@ -1,0 +1,14 @@
+name: Infinite
+version: '1.0.0'
+main: me.example.infinite.InfinitePlugin
+api-version: '1.21.11'
+
+commands:
+  infinite:
+    description: Keep an effect until you die
+    usage: /infinite <effect> [level]  or  /infinite clear
+    permission: infinite.use
+
+permissions:
+  infinite.use:
+    default: op
